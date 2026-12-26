@@ -8,3 +8,7 @@
 /app/build/
 /captures/
 .cxx/
+/tools/
+*.jks
+*.keystore
+keystore.properties
